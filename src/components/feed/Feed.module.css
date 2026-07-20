@@ -1,0 +1,38 @@
+.feed {
+  min-height: calc(100vh - 200px);
+  padding: 2rem 20px;
+  background-color: var(--light-grey);
+}
+
+.feedContainer {
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+.feedTitle {
+  color: var(--student-blue);
+  margin-bottom: 2rem;
+  text-align: center;
+  font-size: 2rem;
+}
+
+.postsList {
+  margin-top: 2rem;
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+.emptyFeed {
+  text-align: center;
+  padding: 3rem;
+  background: var(--white);
+  border-radius: 12px;
+  color: var(--mid-grey);
+}
+
+@media (max-width: 768px) {
+  .feedTitle {
+    font-size: 1.5rem;
+  }
+}

@@ -1,0 +1,101 @@
+.about {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 2rem 20px;
+}
+
+.purpose {
+  background: var(--white);
+  padding: 2rem;
+  border-radius: 12px;
+  margin-bottom: 2rem;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+.purpose h1 {
+  color: var(--student-blue);
+  margin-bottom: 1rem;
+  font-size: 2rem;
+}
+
+.purpose p {
+  margin-bottom: 1rem;
+  line-height: 1.8;
+  color: var(--dark-grey);
+}
+
+.guidelines {
+  background: var(--white);
+  padding: 2rem;
+  border-radius: 12px;
+  margin-bottom: 2rem;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+.guidelines h2 {
+  color: var(--student-blue);
+  margin-bottom: 1rem;
+}
+
+.guidelines ul {
+  list-style-type: none;
+  padding-left: 0;
+}
+
+.guidelines ul li {
+  padding: 0.75rem 0;
+  padding-left: 1.5rem;
+  position: relative;
+  border-bottom: 1px solid var(--light-grey);
+}
+
+.guidelines ul li:before {
+  content: "✓";
+  color: var(--success-green);
+  position: absolute;
+  left: 0;
+  font-weight: bold;
+}
+
+.guidelines ul li:last-child {
+  border-bottom: none;
+}
+
+.contact {
+  background: var(--white);
+  padding: 2rem;
+  border-radius: 12px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+.contact h2 {
+  color: var(--student-blue);
+  margin-bottom: 1rem;
+}
+
+.contactDetails p {
+  margin-bottom: 0.75rem;
+}
+
+.contactDetails a {
+  color: var(--student-blue);
+  text-decoration: none;
+}
+
+.contactDetails a:hover {
+  text-decoration: underline;
+}
+
+@media (max-width: 768px) {
+  .purpose, .guidelines, .contact {
+    padding: 1.5rem;
+  }
+  
+  .purpose h1 {
+    font-size: 1.5rem;
+  }
+  
+  .guidelines h2, .contact h2 {
+    font-size: 1.25rem;
+  }
+}

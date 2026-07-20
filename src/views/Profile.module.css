@@ -1,0 +1,163 @@
+.profile {
+  min-height: calc(100vh - 200px);
+  padding: 2rem 20px;
+  background-color: var(--light-grey);
+}
+
+.profileContainer {
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+.profileHeader {
+  background: var(--white);
+  text-align: center;
+  padding: 2rem;
+  border-radius: 12px;
+  margin-bottom: 2rem;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+.avatar {
+  width: 100px;
+  height: 100px;
+  background-color: var(--student-blue);
+  color: var(--white);
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 3rem;
+  font-weight: bold;
+  margin: 0 auto 1rem;
+}
+
+.profileHeader h1 {
+  color: var(--student-blue);
+  margin-bottom: 0.5rem;
+}
+
+.studentNumber {
+  color: var(--mid-grey);
+  font-size: 0.875rem;
+}
+
+.profileInfo {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+.infoCard {
+  background: var(--white);
+  padding: 1.5rem;
+  border-radius: 12px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+.infoCard h3 {
+  color: var(--student-blue);
+  margin-bottom: 1rem;
+  padding-bottom: 0.5rem;
+  border-bottom: 2px solid var(--light-grey);
+}
+
+.infoRow {
+  display: flex;
+  margin-bottom: 0.75rem;
+}
+
+.label {
+  font-weight: 600;
+  width: 150px;
+  color: var(--dark-grey);
+}
+
+.interestTags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+}
+
+.interestTag {
+  background-color: var(--student-blue);
+  color: var(--white);
+  padding: 0.5rem 1rem;
+  border-radius: 25px;
+  font-size: 0.875rem;
+}
+
+.bio {
+  line-height: 1.6;
+  color: var(--dark-grey);
+}
+
+.statsCard {
+  background: var(--student-blue);
+  padding: 1.5rem;
+  border-radius: 12px;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  text-align: center;
+  color: var(--white);
+}
+
+.stat {
+  display: flex;
+  flex-direction: column;
+}
+
+.statNumber {
+  font-size: 2rem;
+  font-weight: bold;
+}
+
+.statLabel {
+  font-size: 0.875rem;
+  opacity: 0.8;
+}
+
+.noProfile {
+  text-align: center;
+  padding: 4rem 20px;
+}
+
+.noProfile h2 {
+  color: var(--student-blue);
+  margin-bottom: 1rem;
+}
+
+.noProfile p {
+  margin-bottom: 2rem;
+  color: var(--mid-grey);
+}
+
+@media (max-width: 768px) {
+  .profileHeader {
+    padding: 1.5rem;
+  }
+  
+  .avatar {
+    width: 80px;
+    height: 80px;
+    font-size: 2.5rem;
+  }
+  
+  .infoRow {
+    flex-direction: column;
+  }
+  
+  .label {
+    width: auto;
+    margin-bottom: 0.25rem;
+  }
+  
+  .statsCard {
+    grid-template-columns: repeat(3, 1fr);
+    gap: 1rem;
+  }
+  
+  .statNumber {
+    font-size: 1.5rem;
+  }
+}

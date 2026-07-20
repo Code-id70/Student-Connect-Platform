@@ -1,0 +1,39 @@
+.createPost {
+  background: var(--white);
+  border-radius: 12px;
+  padding: 1.5rem;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+  margin-bottom: 2rem;
+}
+
+.createPost textarea {
+  width: 100%;
+  padding: 1rem;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  font-size: 1rem;
+  font-family: inherit;
+  resize: vertical;
+  transition: border-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+.createPost textarea:focus {
+  outline: none;
+  border-color: var(--student-blue);
+  box-shadow: 0 0 0 3px rgba(0,48,135,0.1);
+}
+
+.createPost textarea.error {
+  border-color: var(--error-red);
+}
+
+.errorMessage {
+  color: var(--error-red);
+  font-size: 0.875rem;
+  margin-top: 0.5rem;
+}
+
+.postButton {
+  margin-top: 1rem;
+  text-align: right;
+}

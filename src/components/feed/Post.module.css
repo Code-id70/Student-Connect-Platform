@@ -1,0 +1,137 @@
+.post {
+  background: var(--white);
+  border-radius: 12px;
+  padding: 1.5rem;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.post:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+}
+
+.postHeader {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 1rem;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+
+.userInfo {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+}
+
+.avatar {
+  width: 40px;
+  height: 40px;
+  background-color: var(--student-blue);
+  color: var(--white);
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: bold;
+  font-size: 1rem;
+}
+
+.username {
+  color: var(--student-blue);
+  font-size: 1rem;
+}
+
+.timestamp {
+  color: var(--mid-grey);
+  font-size: 0.75rem;
+}
+
+.postContent {
+  color: var(--dark-grey);
+  line-height: 1.6;
+  margin-bottom: 1rem;
+  padding: 0.5rem 0;
+  white-space: pre-wrap;
+  word-break: break-word;
+}
+
+.postActions {
+  display: flex;
+  gap: 1rem;
+  padding-top: 1rem;
+  border-top: 1px solid var(--light-grey);
+}
+
+.likeButton {
+  background: none;
+  border: none;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.5rem 1rem;
+  border-radius: 25px;
+  transition: all 0.3s ease;
+  color: var(--mid-grey);
+  font-size: 0.875rem;
+}
+
+.likeButton:hover {
+  background-color: #f0f0f0;
+  transform: scale(1.05);
+}
+
+.likeButton.liked {
+  color: #e0245e;
+  background-color: #ffe8ef;
+}
+
+.likeButton.liked .likeIcon {
+  transform: scale(1.1);
+}
+
+.likeIcon {
+  font-size: 1.125rem;
+  transition: transform 0.2s ease;
+}
+
+.deleteButton {
+  background: none;
+  border: none;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.5rem 1rem;
+  border-radius: 25px;
+  transition: all 0.3s ease;
+  color: var(--mid-grey);
+  font-size: 0.875rem;
+}
+
+.deleteButton:hover {
+  background-color: #fee;
+  color: var(--error-red);
+}
+
+.deleteIcon {
+  font-size: 1.125rem;
+}
+
+@media (max-width: 480px) {
+  .post {
+    padding: 1rem;
+  }
+  
+  .postHeader {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+  
+  .postActions {
+    flex-wrap: wrap;
+  }
+}
