@@ -43,7 +43,7 @@ const About = () => {
           <p><strong>Email:</strong> <a href="mailto:connect@student.ac.za">connect@student.ac.za</a></p>
           <p><strong>Campus Location:</strong> 37 Bath Ave, Rosebank, Johannesburg, 2196</p>
           <p><strong>Support Hours:</strong> Monday - Sartuday, 08:00 AM to 16:00 PM</p>
-          <p><strong>Phone:</strong> +27 82 082 0042</p>
+          <p><strong>Phone:</strong> +27 12 345 6789</p>
         </div>
       </section>
     </div>
